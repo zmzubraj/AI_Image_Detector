@@ -44,3 +44,7 @@ Real photograph:
 AI-generated image:
 
 ![AI example](public/examples/ai-example.png)
+
+## Licence
+
+Licensed under the [MIT License](LICENSE), copyright (c) 2026 Zubaer Mahmood Zubraj. Third-party datasets, papers and tools referenced here keep their original terms and are not relicensed.
